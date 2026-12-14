@@ -3,7 +3,7 @@
 
 **Numerical Analyst | Computational Mathematics @ XJTU | AI4S Enthusiast**  
 [![Email](https://img.shields.io/badge/email-conqueror_math@stu.xjtu.edu.cn-c9242f?style=flat-square&logo=gmail)](mailto:conqueror_math@stu.xjtu.edu.cn)
-[![GitHub](https://img.shields.io/github/followers/你的用户名?label=follow&style=flat-square&logo=github)](https://github.com/你的用户名)
+[![GitHub](https://img.shields.io/github/followers/kurisutina42a?label=follow&style=flat-square&logo=github)](https://github.com/kurisutina42a)
 
 ---
 </div>
