@@ -1,5 +1,0 @@
-.noap/
-.venv-noap/
-__pycache__/
-noap.egg-info/
-build/
