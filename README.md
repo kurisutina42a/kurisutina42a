@@ -3,7 +3,7 @@
 
 **Numerical Analyst | Computational Mathematics @ XJTU | AI4S Enthusiast**  
 [![Email](https://img.shields.io/badge/email-conqueror_math@stu.xjtu.edu.cn-c9242f?style=flat-square&logo=gmail)](mailto:conqueror_math@stu.xjtu.edu.cn)
-[![GitHub](https://img.shields.io/badge/GitHub-kurisutina42a-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kurisutina42a)
+[![GitHub](https://img.shields.io/badge/GitHub-kurisutina42a-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/kurisutina42a)
 
 ---
 </div>
