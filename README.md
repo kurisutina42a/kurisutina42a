@@ -51,21 +51,17 @@
 
 ---
 
-### 📈 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=kurisutina42a&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kurisutina42a&layout=compact&theme=tokyonight&hide_border=true" height="150" />
-</p>
-
----
-
 ### 🎵 Beyond Science
 
 - 🎾 Tennis & Table Tennis player.
 - 🎧 Big fan of Mandarin R&B (David Tao, Khalil Fong).
-- 🎨 Interested in Spanish Baroque Art (Velázquez) and Absurdism philosophy.
-
+- 🎮 Video game enthusiast.
 ---
 
-📫 **Reach me:** [conqueror_math@stu.xjtu.edu.cn](mailto:conqueror_math@stu.xjtu.edu.cn)
+### 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kurisutina42a/kurisutina42a/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kurisutina42a/kurisutina42a/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/kurisutina42a/kurisutina42a/output/github-contribution-grid-snake.svg" />
+</picture>
