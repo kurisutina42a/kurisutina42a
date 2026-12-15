@@ -40,9 +40,8 @@
 ### 📄 Preprints
 
 - **An explicit third-order low-regularity integrator for the cubic nonlinear Schrödinger equation**  
-  **Shengxin Luo**, Bin Wang, Yan Wang (2026)  
+  **Shengxin Luo**, Bin Wang, Yan Wang (2026) · *Submitted to ESAIM: M2AN*  
   [![arXiv](https://img.shields.io/badge/arXiv-2610.34918-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.34918)
-
 ---
 
 ### 🛠 Tech Stack
