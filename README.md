@@ -37,6 +37,14 @@
 
 ---
 
+### 📄 Preprints
+
+- **An explicit third-order low-regularity integrator for the cubic nonlinear Schrödinger equation**  
+  **Shengxin Luo**, Bin Wang, Yan Wang (2026)  
+  [![arXiv](https://img.shields.io/badge/arXiv-2610.34918-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.34918)
+
+---
+
 ### 🛠 Tech Stack
 
 **Languages & Computing**  
@@ -56,6 +64,7 @@
 - 🎾 Tennis & Table Tennis player.
 - 🎧 Big fan of Mandarin R&B (David Tao, Khalil Fong).
 - 🎮 Video game enthusiast.
+
 ---
 
 ### 🐍 Contribution Snake
